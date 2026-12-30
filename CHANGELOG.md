@@ -2,7 +2,7 @@
 
 ## 5.0.1 Beta · v5.0.1-beta.1
 
-Windows x64 公开试用候选版本。正式开放下载以 GitHub 的预发布页面为准。
+Windows x64 公开试用版已发布。[下载与安装说明](https://github.com/jiangqihong2004-tech/Lumi-Releases/releases/tag/v5.0.1-beta.1)
 
 ### Windows 文件版本 5.0.1.2
 

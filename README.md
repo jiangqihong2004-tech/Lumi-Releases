@@ -2,9 +2,11 @@
 
 在一台电脑上整理文件、知识库、影音和备忘录。屿光默认离线工作，不需要注册账号，也不要求云盘同步。
 
-**Windows x64 · 5.0.1 Beta**　[查看预发布版本](https://github.com/jiangqihong2004-tech/Lumi-Releases/releases)　·　[问题反馈](https://github.com/jiangqihong2004-tech/Lumi-Releases/issues/new/choose)　·　[隐私说明](PRIVACY.md)
+**5.0.1 Beta**　[下载 Windows x64 安装包（32 MB）](https://github.com/jiangqihong2004-tech/Lumi-Releases/releases/download/v5.0.1-beta.1/Lumi-5.0.1-Beta-Windows-x64-Setup.exe)　·　[SHA-256 校验文件](https://github.com/jiangqihong2004-tech/Lumi-Releases/releases/download/v5.0.1-beta.1/Lumi-5.0.1-Beta-Windows-x64-Setup.exe.sha256)　·　[预发布说明](https://github.com/jiangqihong2004-tech/Lumi-Releases/releases/tag/v5.0.1-beta.1)
 
-**试用进度**　Windows 安装文件已修订到 `5.0.1.2`，目前仍在验收，尚未开放下载。此版支持自选安装位置，修复了文件选择窗口打开失败的问题。可在安装文件的「属性 → 详细信息」中核对版本。
+本版支持分别选择程序目录和个人工作目录，修复了系统文件选择窗口打开失败的问题。可在安装包的「属性 → 详细信息」中核对文件版本 `5.0.1.2`。
+
+[问题反馈](https://github.com/jiangqihong2004-tech/Lumi-Releases/issues/new/choose)　·　[隐私说明](PRIVACY.md)
 
 ![浅色海岸主题下的个人首页，展示虚构样本](screenshots/home.png)
 
@@ -22,8 +24,8 @@
 
 面向 Windows 10 或 11 的 x64 设备，需要系统提供 .NET Framework 4.8 和 Microsoft Edge WebView2 x64 运行时。安装包包含应用所需的 Python 和网页资源，使用者无需安装开发工具、Node.js 或数据库。
 
-1. 打开上方预发布版本页面，查找 `v5.0.1-beta.1`，选择 `Lumi-5.0.1-Beta-Windows-x64-Setup.exe` 及对应校验文件。若尚未列出安装包，请等待正式开放试用。GitHub 自动生成的 Source code 压缩包只含本公开仓库资料，无法安装软件。
-2. 在下载目录打开 PowerShell，运行以下命令，将结果与发布页中的 SHA-256 逐位比对。
+1. 下载上方的 `Lumi-5.0.1-Beta-Windows-x64-Setup.exe` 和对应校验文件。GitHub 自动生成的 Source code 压缩包只含公开仓库资料，无法安装软件。
+2. 在下载目录打开 PowerShell，运行以下命令，将结果与[发布页](https://github.com/jiangqihong2004-tech/Lumi-Releases/releases/tag/v5.0.1-beta.1)及校验文件中的 SHA-256 逐位比对。
 
    ```powershell
    Get-FileHash -Algorithm SHA256 -LiteralPath .\Lumi-5.0.1-Beta-Windows-x64-Setup.exe
